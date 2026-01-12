@@ -1,0 +1,76 @@
+{
+  "workflow_name": "Customer Support Agent System",
+  "workflow_type": "single_agent",
+  "created_at": "2026-01-12T00:00:00Z",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input",
+      "position": {
+        "x": 100,
+        "y": 200
+      }
+    },
+    {
+      "id": "customer_support_agent",
+      "type": "Agent",
+      "label": "Customer Support Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69655e5153963ad1e1151480",
+      "agent_name": "Customer Support Agent",
+      "position": {
+        "x": 400,
+        "y": 200
+      }
+    },
+    {
+      "id": "response_output",
+      "type": "Output",
+      "label": "Response",
+      "nodeCategory": "end",
+      "position": {
+        "x": 700,
+        "y": 200
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "customer_support_agent"
+    },
+    {
+      "source": "customer_support_agent",
+      "target": "response_output"
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": "69655e5153963ad1e1151480",
+      "name": "Customer Support Agent",
+      "type": "single",
+      "description": "Answers customer queries by searching website documentation and content. Provides accurate, helpful responses in a friendly support tone. Handles follow-up questions using conversation memory.",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "rag_id": "69655e40ee1898691306194f",
+      "rag_name": "websiteknowledgebaseru1x",
+      "knowledge_base_name": "Website Knowledge Base",
+      "tools": [],
+      "managed_agents": []
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "69655e40ee1898691306194f",
+      "name": "Website Knowledge Base",
+      "rag_name": "websiteknowledgebaseru1x",
+      "description": "Knowledge base containing website documentation and content for customer support queries",
+      "used_by_agents": ["69655e5153963ad1e1151480"]
+    }
+  ]
+}

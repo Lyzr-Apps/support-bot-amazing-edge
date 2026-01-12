@@ -1,0 +1,59 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "69655e5153963ad1e1151480",
+  "agent_purpose": "research",
+  "description": "Returns customer support answers with sources from knowledge base, confidence scores, and follow-up suggestions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "follow_up_suggestions": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm sorry, but I wasn't able to find information about resetting your password in the available knowledge base. If you need help with resetting your password, please check your account page or contact our support team directly for assistance.",
+      "sources": [],
+      "confidence": 0.0,
+      "follow_up_suggestions": [
+        "How do I change my email address?",
+        "How can I contact support?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-18T04:27:13Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-12T20:50:10.209370",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm sorry, but I wasn't able to find information about resetting your password in the available knowledge base. If you need help with resetting your password, please check your account page or contact our support team directly for assistance.",
+      "sources": [],
+      "confidence": 0.0,
+      "follow_up_suggestions": [
+        "How do I change my email address?",
+        "How can I contact support?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-18T04:27:13Z"
+    }
+  },
+  "test_passed": true
+}
